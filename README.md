@@ -37,7 +37,7 @@ Total: **11,116** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,106 · **Forks**: 66 · **Open issues**: 30 · **Contributors**: 17
+- **Stars**: 1,108 · **Forks**: 65 · **Open issues**: 30 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **11,116** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 3 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 4 | 4 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 11 | 11 | 0 | 2 | 0 | 0 |
-| 360d | 2025-12-11 | 40 | 25 | 0 | 30 | 0 | 0 |
-| last720d | 2024-12-16 | 40 | 25 | 0 | 30 | 0 | 213 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 3 | 3 | 0 | 1 | 0 | 7 |
+| 90d | 2026-09-09 | 4 | 4 | 0 | 1 | 0 | 10 |
+| last180d | 2026-06-11 | 8 | 11 | 0 | 1 | 0 | 24 |
+| 360d | 2025-12-13 | 40 | 25 | 0 | 30 | 0 | 185 |
+| last720d | 2024-12-18 | 40 | 25 | 0 | 30 | 0 | 213 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:04:33Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:10:20Z._
