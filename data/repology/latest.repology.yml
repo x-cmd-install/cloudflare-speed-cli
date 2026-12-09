@@ -1,3 +1,12 @@
+- repo: scoop
+  subrepo: extras
+  binname: cloudflare-speed-cli
+  visiblename: cloudflare-speed-cli
+  version: 1.0.12
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-3.0-only
 - repo: arch
   subrepo: extra
   srcname: cloudflare-speed-cli
@@ -82,7 +91,7 @@
   summary: CLI for internet speed test via Cloudflare
   licenses:
     - GPL-3.0-only
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
   version: 1.0.12
@@ -93,15 +102,15 @@
     - maintainer@zic.email
   licenses:
     - GPL-3.0-only
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: cloudflare-speed-cli
-  binname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
   version: 1.0.12
-  origversion: 1.0.12-1
+  origversion: null
   status: newest
-  summary: CLI for internet speed test via Cloudflare
+  summary: CLI for internet speed test via cloudflare
+  maintainers:
+    - maintainer@zic.email
   licenses:
     - GPL-3.0-only
 - repo: pkgsrc_current
@@ -116,15 +125,6 @@
     - bartosz.kuzma@gmail.com
   categories:
     - net
-- repo: scoop
-  subrepo: extras
-  binname: cloudflare-speed-cli
-  visiblename: cloudflare-speed-cli
-  version: 1.0.12
-  origversion: null
-  status: newest
-  licenses:
-    - GPL-3.0-only
 - repo: terra_rawhide
   srcname: cloudflare-speed-cli
   binname: cloudflare-speed-cli
