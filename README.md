@@ -14,11 +14,11 @@ x install cloudflare-speed-cli
 
 ## Code insight
 
-Total: **11,116** lines of code across **38** files in the top 5 languages.
+Total: **11,660** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 10,831 | 621 | 1,161 | 33 |
+| Rust | 11,375 | 648 | 1,220 | 35 |
 | Svg | 73 | 0 | 0 | 1 |
 | Toml | 71 | 11 | 9 | 2 |
 | Sh | 65 | 3 | 16 | 1 |
@@ -32,27 +32,27 @@ Total: **11,116** lines of code across **38** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.12` (2026-11-03)
-- **Last commit**: 2026-11-03
+- **Last commit**: 2026-12-21
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,118 · **Forks**: 65 · **Open issues**: 30 · **Contributors**: 17
+- **Stars**: 1,119 · **Forks**: 65 · **Open issues**: 30 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 213
+- **Releases**: 40 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 218
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 2 | 3 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-22 | 4 | 4 | 1 | 1 | 0 | 10 |
-| last180d | 2026-06-24 | 6 | 10 | 1 | 1 | 0 | 22 |
-| 360d | 2025-12-26 | 40 | 25 | 1 | 30 | 0 | 124 |
-| last720d | 2024-12-31 | 40 | 25 | 1 | 30 | 0 | 213 |
+| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-23 | 2 | 3 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-23 | 4 | 4 | 1 | 1 | 0 | 15 |
+| last180d | 2026-06-25 | 6 | 9 | 1 | 1 | 0 | 27 |
+| 360d | 2025-12-27 | 40 | 25 | 1 | 30 | 0 | 129 |
+| last720d | 2025-01-01 | 40 | 25 | 1 | 30 | 0 | 218 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:02:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:55Z._
