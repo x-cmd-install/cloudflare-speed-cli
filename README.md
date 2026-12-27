@@ -47,12 +47,12 @@ Total: **11,660** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-27 | 1 | 2 | 1 | 0 | 0 | 8 |
-| 90d | 2026-09-27 | 4 | 4 | 1 | 1 | 0 | 15 |
-| last180d | 2026-06-29 | 6 | 9 | 1 | 1 | 0 | 27 |
-| 360d | 2025-12-31 | 36 | 23 | 1 | 21 | 0 | 129 |
-| last720d | 2025-01-05 | 40 | 25 | 1 | 30 | 0 | 218 |
+| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-28 | 1 | 2 | 1 | 0 | 0 | 5 |
+| 90d | 2026-09-28 | 4 | 4 | 1 | 1 | 0 | 12 |
+| last180d | 2026-06-30 | 6 | 9 | 1 | 1 | 0 | 25 |
+| 360d | 2026-01-01 | 33 | 23 | 1 | 21 | 0 | 118 |
+| last720d | 2025-01-06 | 40 | 25 | 1 | 30 | 0 | 218 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:24:28Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:15:24Z._
