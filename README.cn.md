@@ -14,13 +14,13 @@ x install cloudflare-speed-cli
 
 ## 代码洞察
 
-合计: **11,660** 行代码（覆盖前 5 种语言、共 **40** 个文件）。
+合计: **12,527** 行代码（覆盖前 5 种语言、共 **41** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 11,375 | 648 | 1,220 | 35 |
+| Rust | 12,238 | 656 | 1,276 | 36 |
+| Toml | 75 | 14 | 11 | 2 |
 | Svg | 73 | 0 | 0 | 1 |
-| Toml | 71 | 11 | 9 | 2 |
 | Sh | 65 | 3 | 16 | 1 |
 | Nix | 62 | 2 | 7 | 1 |
 
@@ -31,47 +31,57 @@ x install cloudflare-speed-cli
 
 ## 发布
 
-- **最新版本**: `v1.0.12` (2026-11-03)
-- **最近提交**: 2026-12-21
+- **最新版本**: `1.1.0` (2026-12-27)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 1,121 · **Fork**: 65 · **开放 issue**: 30 · **贡献者**: 17
+- **Star**: 1,121 · **Fork**: 64 · **开放 issue**: 30 · **贡献者**: 17
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 25 · **开放 PR**: 1 · **已关闭 issue**: 30 · **开放 issue**: 0 · **提交数**: 218
+- **发布数**: 41 · **已合并 PR**: 26 · **开放 PR**: 0 · **已关闭 issue**: 30 · **开放 issue**: 0 · **提交数**: 227
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-28 | 1 | 2 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-28 | 4 | 4 | 1 | 1 | 0 | 12 |
-| last180d | 2026-06-30 | 6 | 9 | 1 | 1 | 0 | 25 |
-| 360d | 2026-01-01 | 33 | 23 | 1 | 21 | 0 | 118 |
-| last720d | 2025-01-06 | 40 | 25 | 1 | 30 | 0 | 218 |
+| 30d | 2026-11-28 | 1 | 1 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-29 | 2 | 3 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-29 | 5 | 5 | 0 | 1 | 0 | 19 |
+| last180d | 2026-07-01 | 7 | 9 | 0 | 1 | 0 | 32 |
+| 360d | 2026-01-02 | 34 | 24 | 0 | 20 | 0 | 125 |
+| last720d | 2025-01-07 | 41 | 26 | 0 | 30 | 0 | 227 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz) | 2.6 MiB | `native/darwin/arm64` |
-| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256) | 116 B | `native/darwin/arm64` |
-| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz) | 2.9 MiB | `native/linux/arm64/musl` |
-| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256) | 122 B | `native/linux/arm64/musl` |
-| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz) | 2.8 MiB | `native/darwin/x64` |
-| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256) | 115 B | `native/darwin/x64` |
-| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip) | 3.9 MiB | `native/win/x64` |
-| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256) | 115 B | `native/win/x64` |
-| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz) | 3.2 MiB | `native/linux/x64/musl` |
-| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256) | 121 B | `native/linux/x64/musl` |
-| [dist-manifest.json](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/dist-manifest.json) | 20.4 KiB | `other` |
-| [sha256.sum](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/sha256.sum) | 665 B | `other` |
-| [source.tar.gz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/source.tar.gz) | 699.2 KiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.0.12/source.tar.gz.sha256) | 81 B | `other` |
+| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz) | 2.6 MiB | `native/darwin/arm64` |
+| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256) | 116 B | `native/darwin/arm64` |
+| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz) | 2.9 MiB | `native/linux/arm64/musl` |
+| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256) | 122 B | `native/linux/arm64/musl` |
+| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz) | 2.9 MiB | `native/darwin/x64` |
+| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256) | 115 B | `native/darwin/x64` |
+| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip) | 4.0 MiB | `native/win/x64` |
+| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256) | 115 B | `native/win/x64` |
+| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz) | 3.2 MiB | `native/linux/x64/musl` |
+| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256) | 121 B | `native/linux/x64/musl` |
+| [dist-manifest.json](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/dist-manifest.json) | 20.4 KiB | `other` |
+| [sha256.sum](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/sha256.sum) | 665 B | `other` |
+| [source.tar.gz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/source.tar.gz) | 714.6 KiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/source.tar.gz.sha256) | 81 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cloudflare-speed-cli) 上共有 **14** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.0.12` | ⚠️ outdated |
+| Homebrew | `1.1.0` | ✅ latest |
+| Nix unstable | `1.0.13` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -82,4 +92,4 @@ cloudflare-speed-cli 的安装元数据由 [x-cmd/install](https://github.com/x-
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:15:25Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:09:42Z._
