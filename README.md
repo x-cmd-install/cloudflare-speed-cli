@@ -14,11 +14,11 @@ x install cloudflare-speed-cli
 
 ## Code insight
 
-Total: **12,527** lines of code across **41** files in the top 5 languages.
+Total: **12,587** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,238 | 656 | 1,276 | 36 |
+| Rust | 12,298 | 660 | 1,287 | 36 |
 | Toml | 75 | 14 | 11 | 2 |
 | Svg | 73 | 0 | 0 | 1 |
 | Sh | 65 | 3 | 16 | 1 |
@@ -31,57 +31,46 @@ Total: **12,527** lines of code across **41** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.1.0` (2026-12-27)
-- **Last commit**: 2026-12-27
-- **Assets in release**: 14
+- **Latest**: `v1.1.1` (2026-12-29)
+- **Last commit**: 2026-12-29
+- **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 1,122 · **Forks**: 64 · **Open issues**: 30 · **Contributors**: 17
+- **Stars**: 1,123 · **Forks**: 64 · **Open issues**: 30 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 26 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 227
+- **Releases**: 42 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-30 | 2 | 3 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-30 | 5 | 5 | 1 | 1 | 0 | 19 |
-| last180d | 2026-07-02 | 7 | 9 | 1 | 1 | 0 | 32 |
-| 360d | 2026-01-03 | 33 | 24 | 1 | 19 | 0 | 125 |
-| last720d | 2025-01-08 | 41 | 26 | 1 | 30 | 0 | 227 |
+| 30d | 2026-11-30 | 2 | 2 | 0 | 0 | 0 | 15 |
+| last60d | 2026-10-31 | 3 | 4 | 0 | 0 | 0 | 15 |
+| 90d | 2026-10-01 | 6 | 5 | 0 | 1 | 0 | 22 |
+| last180d | 2026-07-03 | 8 | 10 | 0 | 1 | 0 | 35 |
+| 360d | 2026-01-04 | 33 | 25 | 0 | 19 | 0 | 128 |
+| last720d | 2025-01-09 | 42 | 27 | 0 | 30 | 0 | 231 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz) | 2.6 MiB | `native/darwin/arm64` |
-| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256) | 116 B | `native/darwin/arm64` |
-| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz) | 2.9 MiB | `native/linux/arm64/musl` |
-| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256) | 122 B | `native/linux/arm64/musl` |
-| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz) | 2.9 MiB | `native/darwin/x64` |
-| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256) | 115 B | `native/darwin/x64` |
-| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip) | 4.0 MiB | `native/win/x64` |
-| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256) | 115 B | `native/win/x64` |
-| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz) | 3.2 MiB | `native/linux/x64/musl` |
-| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256) | 121 B | `native/linux/x64/musl` |
-| [dist-manifest.json](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/dist-manifest.json) | 20.4 KiB | `other` |
-| [sha256.sum](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/sha256.sum) | 665 B | `other` |
-| [source.tar.gz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/source.tar.gz) | 714.6 KiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/1.1.0/source.tar.gz.sha256) | 81 B | `other` |
-
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/cloudflare-speed-cli). **1** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.0.12` | ⚠️ outdated |
-| Homebrew | `1.1.0` | ✅ latest |
-| Nix unstable | `1.0.13` | ⚠️ outdated |
+| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz) | 2.6 MiB | `native/darwin/arm64` |
+| [cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256) | 116 B | `native/darwin/arm64` |
+| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz) | 2.9 MiB | `native/linux/arm64/musl` |
+| [cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256) | 122 B | `native/linux/arm64/musl` |
+| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz) | 2.9 MiB | `native/darwin/x64` |
+| [cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256) | 115 B | `native/darwin/x64` |
+| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip) | 4.0 MiB | `native/win/x64` |
+| [cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256) | 115 B | `native/win/x64` |
+| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz) | 3.2 MiB | `native/linux/x64/musl` |
+| [cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256) | 121 B | `native/linux/x64/musl` |
+| [sha256.sum](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/sha256.sum) | 665 B | `other` |
+| [source.tar.gz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz) | 715.7 KiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -92,4 +81,4 @@ Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:34:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:58:03Z._
