@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2745008,
       "digest": "sha256:a25acff65dcfaec22c26b8536070b7c1dcb91a0bccb8c05fd2f6438e2c4a3b76",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:01Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:36a1f63021bc5ea7c4d12e5e1c10578bec97650856eff45d1b64919da0884a68",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:00Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-apple-darwin.tar.xz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3057896,
       "digest": "sha256:561076c626092f5e6de8890ce05796c8d3ff712a6aeafe0e3debacb459f4be91",
-      "download_count": 8,
+      "download_count": 17,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:00Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 122,
       "digest": "sha256:13e56f5234f4888270693fb94dc67010b5fd2eb653f878f5d727ecfe00a4d060",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:00Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-aarch64-unknown-linux-musl.tar.xz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3011888,
       "digest": "sha256:5f78029f4286152ac5a060b07270d8573dcaa51ac3b96be372362724332f4e70",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:01Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:394f0cb1a9b28737f6f53c7dee0989b0d82b9952f9af646baa8f29725d3829de",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:01Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-apple-darwin.tar.xz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4208999,
       "digest": "sha256:d4b2ee17471ea6db232ab2b8312031ea10537af892d0b3924840b1bd7c30fc3b",
-      "download_count": 30,
+      "download_count": 63,
       "created_at": "2026-12-29T19:45:00Z",
       "updated_at": "2026-12-29T19:45:01Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:4e40709b77fe194bf56d023379eb2018b0fc12b41bd5f9c0ecd5b87ad0756ee6",
-      "download_count": 27,
+      "download_count": 29,
       "created_at": "2026-12-29T19:45:01Z",
       "updated_at": "2026-12-29T19:45:01Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3370972,
       "digest": "sha256:892bd11363a6a0908a10b874976632d5af096b01e1e75d462726fbd7a8ade994",
-      "download_count": 34,
+      "download_count": 83,
       "created_at": "2026-12-29T19:45:01Z",
       "updated_at": "2026-12-29T19:45:04Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 121,
       "digest": "sha256:d63a088655289f5340461c131556b47e4dd9076e87178d7de48115f2eb5b008c",
-      "download_count": 8,
+      "download_count": 18,
       "created_at": "2026-12-29T19:45:01Z",
       "updated_at": "2026-12-29T19:45:02Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/cloudflare-speed-cli-x86_64-unknown-linux-musl.tar.xz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 665,
       "digest": "sha256:e8d0f822f551081e0f9917c1560f8df4d9603fa083e32ed0bd16b30766514f36",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-29T19:45:02Z",
       "updated_at": "2026-12-29T19:45:02Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/sha256.sum"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 732854,
       "digest": "sha256:9db73955b1a3288962200d2abf4eeb7cd14b983d67c19c90257550a9b2314293",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-29T19:45:02Z",
       "updated_at": "2026-12-29T19:45:03Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:9c798666d389fbc944bdbc7cb3b0357f5ee3be011fd62b1af6b9c2d8b525694a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-29T19:45:02Z",
       "updated_at": "2026-12-29T19:45:02Z",
       "browser_download_url": "https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz.sha256"
