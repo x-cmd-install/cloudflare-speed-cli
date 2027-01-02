@@ -1,3 +1,14 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: cloudflare-speed-cli
+  binname: cloudflare-speed-cli
+  visiblename: cloudflare-speed-cli
+  version: 1.0.12
+  origversion: 1.0.12-1
+  status: outdated
+  summary: CLI for internet speed test via Cloudflare
+  licenses:
+    - GPL-3.0-only
 - repo: arch
   subrepo: extra
   srcname: cloudflare-speed-cli
@@ -13,8 +24,8 @@
   srcname: net/cloudflare-speed-cli
   binname: cloudflare-speed-cli
   visiblename: net/cloudflare-speed-cli
-  version: 1.0.12
-  origversion: 1.0.12_1
+  version: 1.1.0
+  origversion: null
   status: outdated
   summary: Third-party CLI tool for Cloudflare Speed Test service
   maintainers:
@@ -24,7 +35,7 @@
 - repo: homebrew
   srcname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
-  version: 1.1.0
+  version: 1.1.1
   origversion: null
   status: newest
   summary: Cloudflare-based speed test with optional TUI
@@ -49,17 +60,6 @@
     - GPL-3
   categories:
     - net
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: cloudflare-speed-cli
-  binname: cloudflare-speed-cli
-  visiblename: cloudflare-speed-cli
-  version: 1.0.12
-  origversion: 1.0.12-1
-  status: outdated
-  summary: CLI for internet speed test via Cloudflare
-  licenses:
-    - GPL-3.0-only
 - repo: manjaro_testing
   subrepo: extra
   srcname: cloudflare-speed-cli
@@ -120,19 +120,21 @@
   subrepo: extras
   binname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
-  version: 1.0.12
+  version: 1.1.1
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - GPL-3.0-only
 - repo: terra_rawhide
   srcname: cloudflare-speed-cli
   binname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
-  version: 1.0.12
-  origversion: 1.0.12-1.fcrawhide
-  status: outdated
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
   summary: CLI for internet speed test via cloudflare
+  maintainers:
+    - owen@fyralabs.com
   licenses:
     - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
   categories:
@@ -141,11 +143,69 @@
   srcname: cloudflare-speed-cli
   binname: cloudflare-speed-cli
   visiblename: cloudflare-speed-cli
-  version: 1.0.12
-  origversion: 1.0.12-1.fcrawhide
-  status: outdated
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
   summary: CLI for internet speed test via cloudflare
+  maintainers:
+    - owen@fyralabs.com
   licenses:
     - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
   categories:
     - Unspecified
+- repo: terra_rawhide
+  srcname: cloudflare-speed-cli
+  binname: cloudflare-speed-cli-debuginfo
+  visiblename: cloudflare-speed-cli-debuginfo
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
+  summary: Debug information for package cloudflare-speed-cli
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: cloudflare-speed-cli
+  binname: cloudflare-speed-cli-debuginfo
+  visiblename: cloudflare-speed-cli-debuginfo
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
+  summary: Debug information for package cloudflare-speed-cli
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: cloudflare-speed-cli
+  binname: cloudflare-speed-cli-debugsource
+  visiblename: cloudflare-speed-cli-debugsource
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package cloudflare-speed-cli
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: cloudflare-speed-cli
+  binname: cloudflare-speed-cli-debugsource
+  visiblename: cloudflare-speed-cli-debugsource
+  version: 1.1.1
+  origversion: 1.1.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package cloudflare-speed-cli
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-3.0-or-later AND (MIT OR Apache-2.0) AND Unicode-3.0 AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause AND MIT) AND (BSD-3-Clause OR Apache-2.0) AND (BSD-3-Clause OR MIT) AND BSD-3-Clause AND BSL-1.0 AND CDLA-Permissive-2.0 AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR BSD-3-Clause) AND (MIT OR Zlib OR Apache-2.0) AND MIT AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT) AND Zlib
+  categories:
+    - Development/Debug
