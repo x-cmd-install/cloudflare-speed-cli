@@ -37,7 +37,7 @@ Total: **12,587** lines of code across **41** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,124 · **Forks**: 64 · **Open issues**: 30 · **Contributors**: 17
+- **Stars**: 1,125 · **Forks**: 64 · **Open issues**: 30 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **12,587** lines of code across **41** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 2 | 0 | 0 | 0 | 15 |
-| last60d | 2026-11-02 | 3 | 4 | 0 | 0 | 0 | 15 |
-| 90d | 2026-10-03 | 5 | 5 | 0 | 1 | 0 | 22 |
-| last180d | 2026-07-05 | 8 | 10 | 0 | 1 | 0 | 35 |
-| 360d | 2026-01-06 | 32 | 25 | 0 | 17 | 0 | 128 |
-| last720d | 2025-01-11 | 42 | 27 | 0 | 30 | 0 | 231 |
+| 30d | 2026-12-03 | 2 | 2 | 0 | 0 | 0 | 15 |
+| last60d | 2026-11-03 | 3 | 2 | 0 | 0 | 0 | 15 |
+| 90d | 2026-10-04 | 5 | 5 | 0 | 1 | 0 | 22 |
+| last180d | 2026-07-06 | 8 | 10 | 0 | 1 | 0 | 35 |
+| 360d | 2026-01-07 | 31 | 25 | 0 | 17 | 0 | 128 |
+| last720d | 2025-01-12 | 42 | 27 | 0 | 30 | 0 | 231 |
 
 ## Release assets
 
@@ -72,6 +72,16 @@ Total: **12,587** lines of code across **41** files in the top 5 languages.
 | [source.tar.gz](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz) | 715.7 KiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/kavehtehrani/cloudflare-speed-cli/releases/download/v1.1.1/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/cloudflare-speed-cli). **8** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.0.12` | ⚠️ outdated |
+| Homebrew | `1.1.1` | ✅ latest |
+| Nix unstable | `1.0.13` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cloudflare-speed-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +91,4 @@ Install metadata for cloudflare-speed-cli lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:25:43Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:56:58Z._
